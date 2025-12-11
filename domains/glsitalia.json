@@ -1,0 +1,11 @@
+{
+  "description": "Subdomain for my project",
+  "domain": "is-a.dev",
+  "subdomain": "glsitalia",
+  "owner": {
+    "email": "gaiacovella.cg@gmail.com"
+  },
+  "record": {
+    "CNAME": "unwelcome-marg-irenic.ngrok-free.dev"
+  }
+}
